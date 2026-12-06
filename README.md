@@ -1,16 +1,102 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**marjolainerecto/MarjolaineRecto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4A6C1,100:6D3A5B&height=180&section=header&text=Marjolaine%20Recto&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=BS%20Information%20Technology%20Student&descAlignY=60&descSize=16" width="100%"/>
 
-Here are some ideas to get you started:
+### Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning, creating, and building with code ♡
+
+[![HTML](https://img.shields.io/badge/HTML-EF8DB5?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-CB79A0?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-BB6D98?style=flat-square&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+</div>
+
+---
+
+## About Me
+
+Hi! I'm Marjolaine Recto, a second-year Bachelor of Science in Information Technology student at New Era University. I'm interested in web development, especially HTML and CSS. I enjoy creating website layouts, exploring different design ideas, and learning how to turn ideas into functional and visually appealing interfaces. I'm continuously improving my programming and database management skills as I pursue my journey in Information Technology.
+
+---
+
+## Education
+
+**Bachelor of Science in Information Technology (BSIT)**
+
+New Era University
+
+2025 – Present
+
+---
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-EF8DB5?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-CB79A0?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-BB6D98?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-AE648F?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-965477?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/IBM_DB2-965477?style=for-the-badge&logo=ibm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-CB79A0?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-EF8DB5?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Eclipse-AE648F?style=for-the-badge&logo=eclipseide&logoColor=white"/>
+</p>
+
+---
+
+## Featured Project
+
+### HOPE ERP Inc.
+
+**Enterprise Resource Planning System**
+
+A group-developed ERP system designed to support business operations and management.
+
+I designed the website’s user interface and user experience using Figma. I worked on different ERP modules, including Customer Management, Product Management, Human Resources, and Sales Management.
+
+<p align="left">
+  <a href="https://hope-erpinc.netlify.app/">
+    <img src="https://img.shields.io/badge/Visit%20HOPE%20ERP%20Inc.-CB79A0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## Certifications
+
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=819FC9615C45F2FEAA9C7678E10559B7F1B347A1F314DF84643EDE7040D7C8C1)
+
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=E905DA39A29A39A2E390E9DB16056293FD588FD69CB4B0DEB74F8128F404E9A7)
+
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=FA275DB8B5088FC5025AEC33B9B17D70C2E0D60DE1E815AFED04E0ABB9EA897C)
+
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/0a69fa2fcf2743cfb93e96439d87f16b)
+
+---
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/marjolainerecto/">
+    <img src="https://img.shields.io/badge/LinkedIn-CB79A0?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:arjlainerecto@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EF8DB5?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+<div align="center">
+  Thank you for visiting my profile! ♡
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D3A5B,100:F4A6C1&height=100&section=footer" width="100%"/>
+
+</div>
